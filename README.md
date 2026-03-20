@@ -1,62 +1,29 @@
-<!-- Copy this into your srinibytes/srinibytes repo's README.md -->
+# Hey, I'm Srinivas Kotha
 
-<div align="center">
+Senior Full Stack Engineer with 13+ years building production systems — and the last two years going deep on AI/LLM infrastructure, from RAG pipelines to GPU-accelerated video generation.
 
-<!-- Replace with actual banner image once exported -->
-<!-- <img src="social/banners/github-social-1280x640.svg" alt="Srinibytes Banner" width="100%"/> -->
+I build things that ship. Based in Dallas, TX.
 
-# &lt;Srinibytes/&gt;
+## What I'm Building
 
-### Bytes of Knowledge. Built for the Future.
+**Kokilla** — AI cinematic music video generator. Feed it a song, get back a produced video. 10 orchestrated n8n workflows coordinate FastAPI services, ComfyUI on Vast.ai RTX 4090 GPUs, FLUX image generation, and HunyuanVideo 1.5 — all backed by PostgreSQL and deployed via GitHub Actions CI/CD. Cost per video: $0.83–4.75.
 
-Tech builder & learner. Sharing bytes of real knowledge -- projects, tools & lessons from the field.
+**ChittiCrafts** — AI 3D design-to-print pipeline for heritage craft. Text descriptions go in, Hunyuan3D 2.1 generates the geometry, and print-ready packages come out — bringing traditional Indian art forms into the physical world through 3D printing.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0C0F14?style=for-the-badge&logo=linkedin&logoColor=2DD4A8)](https://www.linkedin.com/company/srinibytes/)
-[![YouTube](https://img.shields.io/badge/YouTube-0C0F14?style=for-the-badge&logo=youtube&logoColor=2DD4A8)](https://www.youtube.com/@srinibytes-l2i)
-[![Twitter](https://img.shields.io/badge/Twitter-0C0F14?style=for-the-badge&logo=x&logoColor=2DD4A8)](https://x.com/srinivaskotha)
-[![Instagram](https://img.shields.io/badge/Instagram-0C0F14?style=for-the-badge&logo=instagram&logoColor=2DD4A8)](https://instagram.com/srinibytes)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0C0F14?style=for-the-badge&logo=googlechrome&logoColor=2DD4A8)](https://srinivaskotha.uk)
+## Currently
 
-</div>
+- Designing multi-agent orchestration systems with Claude and n8n
+- Building RAG pipelines with pgvector, LangChain, and Azure OpenAI
+- Writing about AI engineering at [srinibytes.hashnode.dev](https://srinibytes.hashnode.dev)
 
----
+## Tech
 
-### About Me
+**.NET / Azure** (primary stack) · **Python / FastAPI** · **React / TypeScript** · **Docker** · **PostgreSQL**
 
-I'm Srini -- a technology professional who builds, documents, and shares everything I learn. Srinibytes is my platform for turning real-world experience into practical knowledge that others can use.
+**AI/ML:** Azure OpenAI · Claude API · LangChain · RAG · pgvector · ComfyUI
 
-### What I Build
+**Infra:** n8n · GitHub Actions · Terraform · Vast.ai
 
-- **AI Orchestration** -- Self-hosted AI pipelines with n8n, Docker, and cloud GPUs
-- **Automation** -- Production workflow systems handling real workloads
-- **Infrastructure** -- Docker Compose stacks, VPS management, CI/CD pipelines
-- **Web** -- React + TypeScript portfolio and tooling
+## Connect
 
-### Tech Stack
-
-![Python](https://img.shields.io/badge/Python-0C0F14?style=flat-square&logo=python&logoColor=2DD4A8)
-![TypeScript](https://img.shields.io/badge/TypeScript-0C0F14?style=flat-square&logo=typescript&logoColor=2DD4A8)
-![React](https://img.shields.io/badge/React-0C0F14?style=flat-square&logo=react&logoColor=2DD4A8)
-![Docker](https://img.shields.io/badge/Docker-0C0F14?style=flat-square&logo=docker&logoColor=2DD4A8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0C0F14?style=flat-square&logo=postgresql&logoColor=2DD4A8)
-![n8n](https://img.shields.io/badge/n8n-0C0F14?style=flat-square&logo=n8n&logoColor=2DD4A8)
-![Linux](https://img.shields.io/badge/Linux-0C0F14?style=flat-square&logo=linux&logoColor=2DD4A8)
-![Nginx](https://img.shields.io/badge/Nginx-0C0F14?style=flat-square&logo=nginx&logoColor=2DD4A8)
-
-### Content Pillars
-
-| Pillar | What to Expect |
-|--------|---------------|
-| **Build Logs** | Real projects -- what, why, how, and what broke |
-| **Skill Bytes** | One focused lesson per post |
-| **Tool Reviews** | Honest takes on dev tools and AI tools |
-| **Career Lessons** | Wins, mistakes, pivots -- the real story |
-| **Curated Resources** | Handpicked repos, reads, and courses |
-
----
-
-<div align="center">
-
-*One byte at a time.*
-
-</div>
+[LinkedIn](https://linkedin.com/in/srinik7) · [Blog](https://srinibytes.hashnode.dev) · [srinivaskotha.uk](https://srinivaskotha.uk)
